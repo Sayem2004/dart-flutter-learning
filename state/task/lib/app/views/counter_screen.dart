@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'SettingsScreen.dart';
+import 'Quantity_Selector.dart';
 
 class Counterscreen extends StatefulWidget {
   const Counterscreen({super.key});
@@ -59,6 +61,16 @@ class _CounterscreenState extends State<Counterscreen> {
               counter = 0;
             });
           }, child: Text("Reset")),
+          SizedBox(height: 20,),
+          ElevatedButton(onPressed: (){
+            Navigator.push(context, MaterialPageRoute(builder: (context)=>QuantitySelector(),),);
+          },
+              child: Text("Task 4")),
+          SizedBox(height: 20,),
+          ElevatedButton(onPressed: (){
+            Navigator.push(context, MaterialPageRoute(builder: (context)=>SettingsScreen(),),);
+          },
+              child: Text("Task 3")),
 
 
         ],
